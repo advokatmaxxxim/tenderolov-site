@@ -1,0 +1,30 @@
+/* Правові сторінки й часті запитання (privacy, terms, delete-account, faq): ті самі шрифти й кольори, що й на сайті, без скриптів. */
+@font-face { font-family: "Fixel Text"; src: url(fonts/FixelText-Regular.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Fixel Text"; src: url(fonts/FixelText-SemiBold.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Fixel Display"; src: url(fonts/FixelDisplay-Bold.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+:root { --bg: #ffffff; --ink: #111110; --muted: #5b5b56; --hair: #e3e3dd; --yellow: #ffd23f; --panel: #f4f4ef; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --bg: #131412; --ink: #f2f2ee; --muted: #a9a9a1; --hair: #2e2f2b; --panel: #1d1e1b; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 "Fixel Text", system-ui, sans-serif;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.top { border-bottom: 2px solid var(--ink); padding: .7rem 0; }
+.top a { font: 700 1.25rem/1 "Fixel Display", system-ui, sans-serif; color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; gap: .5rem; }
+.top svg { width: 32px; height: 32px; }
+main { max-width: 760px; margin: 0 auto; padding: 1.5rem 0 3rem; }
+.top div { max-width: 760px; margin: 0 auto; }
+h1 { font: 700 1.9rem/1.15 "Fixel Display", system-ui, sans-serif; margin: 0 0 .5rem; letter-spacing: -.01em; text-wrap: balance; }
+h2 { font: 700 1.25rem/1.25 "Fixel Display", system-ui, sans-serif; margin: 2rem 0 .5rem; text-wrap: balance; }
+h3 { font-size: 1.05rem; margin: 1.4rem 0 .3rem; }
+p, li { max-width: 68ch; }
+ul, ol { padding-left: 1.3em; }
+li { margin: .25rem 0; }
+.meta { color: var(--muted); font-size: .92rem; margin: 0 0 1.2rem; }
+.lead { background: var(--panel); border-left: 6px solid var(--yellow); padding: .8rem 1rem; }
+a { color: var(--ink); text-decoration-color: var(--yellow); text-decoration-thickness: 3px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.nav { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; border-top: 1px solid var(--hair); margin-top: 2.5rem; padding-top: 1rem; font-size: .95rem; }
+@media print { .top, .nav { display: none; } body { font-size: 12pt; } }
+.top svg { fill: none; }
+.top svg circle:first-child { fill: var(--yellow); stroke: #111110; stroke-width: 2; }
+.top svg path, .top svg circle:last-child { stroke: #111110; stroke-width: 2.6; fill: none; }
+.top svg .barb { fill: #111110; stroke: none; }
+/* Android-застосунок (Р-33): назва документа й «Назад» – у рідній верхній панелі, шапка сайту зайва */
+html.in-app .top { display: none; }
