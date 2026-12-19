@@ -1,0 +1,98 @@
+{
+ "belowThreshold": {
+  "name": "Спрощена закупівля",
+  "method": "open"
+ },
+ "requestForProposal": {
+  "name": "Торги за правилами організатора",
+  "method": "open"
+ },
+ "aboveThreshold": {
+  "name": "Відкриті торги з особливостями",
+  "method": "open"
+ },
+ "competitiveOrdering": {
+  "name": "Тендер",
+  "method": "selective"
+ },
+ "aboveThresholdUA": {
+  "name": "Відкриті торги з публікацією українською мовою",
+  "method": "open"
+ },
+ "aboveThresholdEU": {
+  "name": "Відкриті торги з публікацією англійською мовою",
+  "method": "open"
+ },
+ "openTendering": {
+  "name": "Відкриті торги",
+  "method": "open"
+ },
+ "negotiation": {
+  "name": "Переговорна процедура",
+  "method": "limited"
+ },
+ "negotiation.quick": {
+  "name": "Переговорна процедура (скорочена)",
+  "method": "limited"
+ },
+ "negotiatedWithoutPriorNotice": {
+  "name": "Переговорна процедура без попередньої публікації",
+  "method": "limited"
+ },
+ "aboveThresholdUA.defense": {
+  "name": "Переговорна процедура для потреб оборони",
+  "method": "open"
+ },
+ "competitiveDialogueUA": {
+  "name": "Конкурентний діалог 1-ий етап",
+  "method": "open"
+ },
+ "competitiveDialogueEU": {
+  "name": "Конкурентний діалог з публікацією англійською мовою 1-ий етап",
+  "method": "open"
+ },
+ "competitiveDialogueUA.stage2": {
+  "name": "Конкурентний діалог 2-ий етап",
+  "method": "selective"
+ },
+ "competitiveDialogueEU.stage2": {
+  "name": "Конкурентний діалог з публікацією англійською мовою 2-ий етап",
+  "method": "selective"
+ },
+ "reporting": {
+  "name": "Закупівля без використання електронної системи",
+  "method": "limited"
+ },
+ "esco": {
+  "name": "Відкриті торги для закупівлі енергосервісу",
+  "method": "open"
+ },
+ "closeFrameworkAgreementUA": {
+  "name": "Укладання рамкової угоди",
+  "method": "open"
+ },
+ "closeFrameworkAgreementSelectionUA": {
+  "name": "Відбір для закупівлі за рамковою угодою",
+  "method": "selective"
+ },
+ "centralizedProcurement": {
+  "name": "Закупівля через Централізовану закупівельну організацію",
+  "method": ""
+ },
+ "priceQuotation": {
+  "name": "Запит (ціни) пропозицій",
+  "method": "selective"
+ },
+ "simple.defense": {
+  "name": "Спрощені торги із застосуванням електронної системи закупівель",
+  "method": "open"
+ },
+ "complexAsset.arma": {
+  "name": "Відбір управителя складного активу",
+  "method": "open"
+ },
+ "simpleAsset.arma": {
+  "name": "Аукціон з визначення управителя простого активу",
+  "method": "selective"
+ }
+}

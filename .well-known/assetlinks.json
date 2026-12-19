@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ua.vn.tenderolov",
+      "sha256_cert_fingerprints": [
+        "7E:62:75:FE:E3:21:A9:7F:1D:46:C6:26:20:A8:04:81:BB:E1:E9:1A:EC:79:3F:6A:3F:40:CF:B4:49:65:78:A4",
+        "32:08:D0:4F:26:CA:9B:9D:23:99:41:62:3A:D9:8D:69:74:E1:2E:CB:4F:32:F0:64:33:FB:1B:13:46:32:41:24",
+        "C1:B7:85:30:2D:8B:E4:A0:69:D6:B0:13:24:F3:C4:82:64:59:22:E3:99:DA:14:42:40:28:21:22:4A:C5:5C:1F"
+      ]
+    }
+  }
+]
